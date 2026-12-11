@@ -12,7 +12,8 @@
 
 [Car Performance & Analysis ] (https://www.kaggle.com/code/analyticaobscura/car-performance-analysis/notebook)
 
-(<img width="1254" height="1254" alt="Midnight Camera at the Car Meet" src="https://github.com/user-attachments/assets/1d54f8cf-8382-44f8-bef4-676e0fbf48c7" />
+
+<img width="1254" height="1254" alt="Midnight Camera at the Car Meet" src="https://github.com/user-attachments/assets/1d54f8cf-8382-44f8-bef4-676e0fbf48c7" />
 
 
 *i added this photo because it has all the thing i enjoy the most all in one photo anime,photography, and automotive performance and it just a really cool photo i did myself i have a very deep passion for my hobbies its bring me peace and joy whenever i get the chance to do so*
